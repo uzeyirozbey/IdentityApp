@@ -5,10 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{D8917BBE-DDC3-40EB-AEB0-7EE57B54634C}|NetCoreIdentityBlogApp\\NetCoreIdentityBlogApp.csproj|c:\\users\\uzeyir\\documents\\github\\identityapp\\netcoreidentityblogapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8917BBE-DDC3-40EB-AEB0-7EE57B54634C}|NetCoreIdentityBlogApp\\NetCoreIdentityBlogApp.csproj|solutionrelative:netcoreidentityblogapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8917BBE-DDC3-40EB-AEB0-7EE57B54634C}|NetCoreIdentityBlogApp\\NetCoreIdentityBlogApp.csproj|c:\\users\\uzeyir\\documents\\github\\identityapp\\netcoreidentityblogapp\\views\\home\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D8917BBE-DDC3-40EB-AEB0-7EE57B54634C}|NetCoreIdentityBlogApp\\NetCoreIdentityBlogApp.csproj|solutionrelative:netcoreidentityblogapp\\views\\home\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,22 +24,9 @@
               "RelativeDocumentMoniker": "NetCoreIdentityBlogApp\\Controllers\\HomeController.cs",
               "ToolTip": "C:\\Users\\uzeyir\\Documents\\GitHub\\IdentityApp\\NetCoreIdentityBlogApp\\Controllers\\HomeController.cs",
               "RelativeToolTip": "NetCoreIdentityBlogApp\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAGYAAAAAAAAAAAAMwG0AAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAIwHIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-24T20:47:17.294Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ResetPassword.cshtml",
-              "DocumentMoniker": "C:\\Users\\uzeyir\\Documents\\GitHub\\IdentityApp\\NetCoreIdentityBlogApp\\Views\\Home\\ResetPassword.cshtml",
-              "RelativeDocumentMoniker": "NetCoreIdentityBlogApp\\Views\\Home\\ResetPassword.cshtml",
-              "ToolTip": "C:\\Users\\uzeyir\\Documents\\GitHub\\IdentityApp\\NetCoreIdentityBlogApp\\Views\\Home\\ResetPassword.cshtml",
-              "RelativeToolTip": "NetCoreIdentityBlogApp\\Views\\Home\\ResetPassword.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAqwBEAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-01-24T20:46:46.727Z",
+              "WhenOpened": "2025-02-01T20:06:51.371Z",
               "EditorCaption": ""
             }
           ]

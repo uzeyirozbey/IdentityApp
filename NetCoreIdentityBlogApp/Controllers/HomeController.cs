@@ -28,7 +28,7 @@ namespace NetCoreIdentityBlogApp.Controllers
         public IActionResult Privacy() => View();
         public IActionResult SignIn() => View();
         [HttpPost]
-        public async Task<IActionResult> SignIn(SignInViewModel request, string? returnUrl = null)
+        public async Task<IActionResult> SignIn (SignInViewModel request, string? returnUrl = null)
         {
             returnUrl = returnUrl ?? Url.Action("Index", "Home");
 
@@ -43,7 +43,7 @@ namespace NetCoreIdentityBlogApp.Controllers
 
             if (SignInResult.Succeeded)
             {
-                return Redirect(returnUrl);
+                return Redirect(returnUrl!);
             }
 
 
@@ -94,7 +94,7 @@ namespace NetCoreIdentityBlogApp.Controllers
             }
             string passwordResetToken = await _UserManager.GeneratePasswordResetTokenAsync(hasUser);
             var passwordResetLink = Url.Action("ResetPassword","Home", new {userId =hasUser.Id, Token = passwordResetToken},HttpContext.Request.Scheme,"localhost:7009" );
-            await _EmailService.SendResetPasswordEmail(passwordResetLink,hasUser.Email);
+            await _EmailService.SendResetPasswordEmail(passwordResetLink!,hasUser.Email!);
 
             TempData["SuccessMessage"] = "Şifre yenileme linki , eposta adresinize gönderilmiştir.";
             return RedirectToAction(nameof(ForgetPassword));
@@ -112,7 +112,8 @@ namespace NetCoreIdentityBlogApp.Controllers
         {
             var userId = TempData["userId"]!.ToString();
             var token = TempData["token"]!.ToString();
-            var hasUser = await _UserManager.FindByIdAsync(userId);
+
+            var hasUser = await _UserManager.FindByIdAsync(userId!);
             if (hasUser == null || token==null) {
                 throw new Exception("Bir hata oluştu");
             }

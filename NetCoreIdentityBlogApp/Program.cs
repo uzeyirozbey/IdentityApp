@@ -16,6 +16,11 @@ builder.Services.AddDbContext<AppDbContext>(options =>
         .Configuration.GetConnectionString("SqlCon"));
 });
 
+// Kullanıcı bilgisi değiştiğinde logine yönlendirme sağlar.
+builder.Services.Configure<SecurityStampValidatorOptions>(options =>
+{
+    options.ValidationInterval = TimeSpan.FromMinutes(30);
+});
 
 //builder.Services.AddIdentity<AppUser,AppRole>().AddEntityFrameworkStores<AppDbContext>();
 builder.Services.Configure<EmailSettings>(builder.Configuration.GetSection("EmailSettings"));

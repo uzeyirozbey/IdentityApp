@@ -724,13 +724,13 @@
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\NetCoreIdentityBlogApp.tmbs4rxfwx.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5ckE7MyK3UdjSZv\u002B68\u002B677FX9Sm3ecly/Zksw69c4ek="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2292"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225ckE7MyK3UdjSZv\u002B68\u002B677FX9Sm3ecly/Zksw69c4ek=\u0022"},{"Name":"Last-Modified","Value":"Fri, 24 Jan 2025 14:10:21 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2292"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225ckE7MyK3UdjSZv\u002B68\u002B677FX9Sm3ecly/Zksw69c4ek=\u0022"},{"Name":"Last-Modified","Value":"Sat, 01 Feb 2025 20:29:43 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/NetCoreIdentityBlogApp/NetCoreIdentityBlogApp.tmbs4rxfwx.bundle.scp.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\NetCoreIdentityBlogApp.tmbs4rxfwx.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"tmbs4rxfwx"},{"Name":"integrity","Value":"sha256-5ckE7MyK3UdjSZv\u002B68\u002B677FX9Sm3ecly/Zksw69c4ek="},{"Name":"label","Value":"_content/NetCoreIdentityBlogApp/NetCoreIdentityBlogApp.bundle.scp.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2292"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225ckE7MyK3UdjSZv\u002B68\u002B677FX9Sm3ecly/Zksw69c4ek=\u0022"},{"Name":"Last-Modified","Value":"Fri, 24 Jan 2025 14:10:21 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2292"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225ckE7MyK3UdjSZv\u002B68\u002B677FX9Sm3ecly/Zksw69c4ek=\u0022"},{"Name":"Last-Modified","Value":"Sat, 01 Feb 2025 20:29:43 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
   </ItemGroup>
 </Project>

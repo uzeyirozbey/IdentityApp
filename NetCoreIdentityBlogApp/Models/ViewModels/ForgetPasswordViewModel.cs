@@ -7,6 +7,6 @@ namespace NetCoreIdentityBlogApp.Models.ViewModels
         [EmailAddress(ErrorMessage = "Mail alanı boş bırakılamaz!!")]
         [Required(ErrorMessage = "Mail alanı boş bırakılamaz!!")]
         [Display(Name = "Email : ")]
-        public string Email { get; set; }
+        public string? Email { get; set; }
     }
 }
