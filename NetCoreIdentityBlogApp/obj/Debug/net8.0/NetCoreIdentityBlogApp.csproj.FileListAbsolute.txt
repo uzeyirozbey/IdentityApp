@@ -510,12 +510,6 @@ C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\ne
 C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\staticwebassets\msbuild.NetCoreIdentityBlogApp.Microsoft.AspNetCore.StaticWebAssets.props
-C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\staticwebassets\msbuild.NetCoreIdentityBlogApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
-C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\staticwebassets\msbuild.build.NetCoreIdentityBlogApp.props
-C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.NetCoreIdentityBlogApp.props
-C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.NetCoreIdentityBlogApp.props
-C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\staticwebassets.pack.json
 C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\NetCoreI.FA870A9C.Up2Date
 C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\NetCoreIdentityBlogApp.dll
@@ -523,3 +517,4 @@ C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\ne
 C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\NetCoreIdentityBlogApp.pdb
 C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\NetCoreIdentityBlogApp.genruntimeconfig.cache
 C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\ref\NetCoreIdentityBlogApp.dll
+C:\Users\uzeyir\Documents\GitHub\IdentityApp\NetCoreIdentityBlogApp\obj\Debug\net8.0\staticwebassets.build.json.cache

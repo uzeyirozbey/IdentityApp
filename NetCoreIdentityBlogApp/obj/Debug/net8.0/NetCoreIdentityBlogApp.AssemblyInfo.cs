@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NetCoreIdentityBlogApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+54e3c1c20410250df928aa011064428c69f1fc81")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+790abcf49e2d8902a91b64558c40f7a1de58ffca")]
 [assembly: System.Reflection.AssemblyProductAttribute("NetCoreIdentityBlogApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NetCoreIdentityBlogApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
